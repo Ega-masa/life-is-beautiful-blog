@@ -173,6 +173,7 @@ SLIDES = {
     1815: "visuals_2026-11-27-am/slide_1117_am_t14.png",
     1819: "visuals_2026-11-28-am/slide_1117_am_t16.png",
     1820: "visuals_2026-11-28-am/slide_1117_am_qa.png",
+    1823: "visuals_2026-11-29-am/slide_1117_summary.png",
     1816: "visuals_2026-11-27-am/slide_1117_am_t15.png",
     1813: "visuals_2026-06-16-pm/slide_0616_pm_t3.png",
     1814: "visuals_2026-06-16-pm/slide_0616_pm_t4.png",
