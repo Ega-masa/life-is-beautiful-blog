@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T07:38:14+09:00",
+  "updated_at": "2026-12-07T07:38:14+09:00",
   "muse": {
     "status": "ok",
-    "weekly_used_pct": 9.0,
-    "weekly_remaining_pct": 91.0,
+    "weekly_used_pct": 46.0,
+    "weekly_remaining_pct": 54.0,
     "reset_at_text": "Dec 12 at 1:34 AM JST",
     "additional_used_pct": 3.0,
     "additional_left_text": "3.8B",
@@ -24,12 +24,12 @@
     "status": "ok",
     "balance_jpy": 2221,
     "balance_usd": 13.82,
-    "week_jpy": 2552,
-    "week_usd": 15.876359,
+    "week_jpy": 352,
+    "week_usd": 2.189914,
     "note": "Management API の実残高（台帳ベース。当期使用額の反映が遅れる場合あり）"
   },
   "fx": {
-    "usd_jpy": 160.740462,
+    "usd_jpy": 160.739883,
     "source": "open.er-api.com"
   }
 }
