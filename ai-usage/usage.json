@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:38:11+09:00",
+  "updated_at": "2026-12-10T08:11:22+09:00",
   "muse": {
     "status": "ok",
     "weekly_used_pct": 80.0,
@@ -24,8 +24,8 @@
     "status": "ok",
     "balance_jpy": 2220,
     "balance_usd": 13.82,
-    "week_jpy": 330,
-    "week_usd": 2.053299,
+    "week_jpy": 260,
+    "week_usd": 1.617668,
     "note": "Management API の実残高（台帳ベース。当期使用額の反映が遅れる場合あり）"
   },
   "fx": {
