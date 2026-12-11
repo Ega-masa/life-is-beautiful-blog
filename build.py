@@ -213,6 +213,8 @@ SLIDES = {
     1849: "visuals_2026-06-30-pm/slide_0630_pm_t4.png",
     1852: "visuals_2026-06-30-pm/slide_0630_pm_t5.png",
     1853: "visuals_2026-06-30-pm/slide_0630_pm_t6.png",
+    1856: "visuals_2026-06-30-pm/slide_0630_pm_t7.png",
+    1857: "visuals_2026-06-30-pm/slide_0630_pm_t8.png",
 }
 
 # 旧URL -> Q&Aページのアンカーへの転送（統合で消えたテーマのリンク切れ防止）
