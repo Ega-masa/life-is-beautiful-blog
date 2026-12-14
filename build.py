@@ -209,12 +209,18 @@ SLIDES = {
     1851: "visuals_2026-12-10-am/slide_1210_am_u6.png",
     1854: "visuals_2026-12-11-am/slide_1211_am_u7.png",
     1855: "visuals_2026-12-11-am/slide_1211_am_u8.png",
+    1858: "visuals_2026-12-12-am/slide_1212_am_u9.png",
+    1859: "visuals_2026-12-12-am/slide_1212_am_u10.png",
     1848: "visuals_2026-06-30-pm/slide_0630_pm_t3.png",
     1849: "visuals_2026-06-30-pm/slide_0630_pm_t4.png",
     1852: "visuals_2026-06-30-pm/slide_0630_pm_t5.png",
     1853: "visuals_2026-06-30-pm/slide_0630_pm_t6.png",
     1856: "visuals_2026-06-30-pm/slide_0630_pm_t7.png",
     1857: "visuals_2026-06-30-pm/slide_0630_pm_t8.png",
+    1860: "visuals_2026-06-30-pm/slide_0630_pm_t9.png",
+    1861: "visuals_2026-06-30-pm/slide_0630_pm_t10.png",
+    1862: "visuals_2026-06-30-pm/slide_0630_pm_t11.png",
+    1863: "visuals_2026-06-30-pm/slide_0630_pm_t12.png",
 }
 
 # 旧URL -> Q&Aページのアンカーへの転送（統合で消えたテーマのリンク切れ防止）
