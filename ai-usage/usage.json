@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T20:05:49+09:00",
+  "updated_at": "2026-12-20T07:38:10+09:00",
   "muse": {
     "status": "ok",
-    "weekly_used_pct": 2.0,
-    "weekly_remaining_pct": 98.0,
+    "weekly_used_pct": 4.0,
+    "weekly_remaining_pct": 96.0,
     "reset_at_text": "Dec 26 at 1:55 AM JST",
-    "additional_used_pct": null,
-    "additional_left_text": null,
+    "additional_used_pct": 3.0,
+    "additional_left_text": "3.8B",
     "note": "Muse は割合と概数（例: 3.9B）しか提供しないため、正確な残トークン数は出せません"
   },
   "claude": {
@@ -24,8 +24,8 @@
     "status": "ok",
     "balance_jpy": 0,
     "balance_usd": 0.0,
-    "week_jpy": 2874,
-    "week_usd": 17.773972,
+    "week_jpy": 2923,
+    "week_usd": 18.07819,
     "note": "Management API の実残高（台帳ベース。当期使用額の反映が遅れる場合あり）"
   },
   "fx": {
