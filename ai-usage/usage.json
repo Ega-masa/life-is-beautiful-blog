@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T07:38:12+09:00",
+  "updated_at": "2026-12-29T07:38:12+09:00",
   "muse": {
     "status": "ok",
-    "weekly_used_pct": 3.0,
-    "weekly_remaining_pct": 97.0,
+    "weekly_used_pct": 11.0,
+    "weekly_remaining_pct": 89.0,
     "reset_at_text": "Jan 4 at 1:55 AM JST",
     "additional_used_pct": null,
     "additional_left_text": null,
@@ -29,7 +29,7 @@
     "note": "Management API の実残高（台帳ベース。当期使用額の反映が遅れる場合あり）"
   },
   "fx": {
-    "usd_jpy": 161.918156,
+    "usd_jpy": 161.920312,
     "source": "open.er-api.com"
   }
 }
