@@ -264,6 +264,8 @@ SLIDES = {
     1926: "visuals_2026-12-31-am/slide_1231_am_u4.png",
     1927: "visuals_2026-12-31-pm/slide_0728_pm_t5.png",
     1928: "visuals_2026-12-31-pm/slide_0728_pm_t6.png",
+    1929: "visuals_2027-01-01-am/slide_0101_am_u5.png",
+    1930: "visuals_2027-01-01-am/slide_0101_am_u6.png",
     1866: "visuals_2026-12-15-pm/slide_0714_pm_t1.png",
     1867: "visuals_2026-12-15-pm/slide_0714_pm_t2.png",
     1870: "visuals_2026-12-16-pm/slide_0714_pm_t3.png",
