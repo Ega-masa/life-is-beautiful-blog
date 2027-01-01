@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T07:38:13+09:00",
+  "updated_at": "2027-01-02T07:38:11+09:00",
   "muse": {
     "status": "ok",
-    "weekly_used_pct": 39.0,
-    "weekly_remaining_pct": 61.0,
+    "weekly_used_pct": 48.0,
+    "weekly_remaining_pct": 52.0,
     "reset_at_text": "Jan 4 at 1:55 AM JST",
     "additional_used_pct": null,
     "additional_left_text": null,
@@ -11,11 +11,11 @@
   },
   "claude": {
     "status": "stub",
-    "week_jpy": 585,
-    "total_jpy": 585,
+    "week_jpy": 586,
+    "total_jpy": 586,
     "week_usd": 3.6,
     "total_usd": 3.6,
-    "est_balance_jpy": 16467,
+    "est_balance_jpy": 16495,
     "est_balance_note": "推定値: 基準 $101.36（2026-11-24T20:04+09:00 時点） - 基準以降の使用 $0.00。Anthropic には残高APIがないため公式値ではありません",
     "source": "spend_cache.json",
     "note": "使用額は ローカル集計キャッシュ ベース。残高は推定のみ（公式の残高APIなし）"
@@ -29,7 +29,7 @@
     "note": "Management API の実残高（台帳ベース。当期使用額の反映が遅れる場合あり）"
   },
   "fx": {
-    "usd_jpy": 162.461095,
+    "usd_jpy": 162.738457,
     "source": "open.er-api.com"
   }
 }
